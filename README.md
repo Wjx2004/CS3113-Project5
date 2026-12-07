@@ -16,29 +16,9 @@ On macOS, double-click `Run.command`. You can also open a terminal in this folde
 
 You need g++, make, pkg-config, and raylib installed.
 
-## Full artwork
+## Artwork
 
-This public copy includes the redistributable game assets. It uses simpler graphics without the separately licensed Jianghu textures.
-
-For the full artwork, get [Jianghu: Immortal Peaks Lite](https://infreak.itch.io/jianghu-immortal-peaks-lite) from the creator. The game expects the textures below under `assets/art/`. The source pack may use different filenames.
-
-- `cloud_stele.png`
-- `flying_sword.png`
-- `giant_sword.png`
-- `hero_attack.png`
-- `hero_idle.png`
-- `hero_walk.png`
-- `icon_jade_slip.png`
-- `icon_pill.png`
-- `icon_stone.png`
-- `icon_sword.png`
-- `icon_talisman.png`
-- `jianghu_terrain.png`
-- `lingzhi.png`
-- `mossy_boulder.png`
-- `peach_tree.png`
-- `pine_tree.png`
-- `rock_spire.png`
+The game includes 17 textures from [Jianghu: Immortal Peaks Lite](https://infreak.itch.io/jianghu-immortal-peaks-lite) by InFreak (yusufkrtp), with the creator’s permission for this repository. See the [original asset license](assets/art/IMMORTAL_PEAKS_LICENSE.txt).
 
 ## Controls
 
