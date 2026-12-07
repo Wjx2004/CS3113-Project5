@@ -16,10 +16,6 @@ On macOS, double-click `Run.command`. You can also open a terminal in this folde
 
 You need g++, make, pkg-config, and raylib installed.
 
-## Artwork
-
-The game includes 17 textures from [Jianghu: Immortal Peaks Lite](https://infreak.itch.io/jianghu-immortal-peaks-lite) by InFreak (yusufkrtp), with the creator’s permission for this repository. See the [original asset license](assets/art/IMMORTAL_PEAKS_LICENSE.txt).
-
 ## Controls
 
 | Key | Action |
@@ -57,3 +53,5 @@ The manuals and talisman are optional. The herbs, recipe, spirit core, and Merid
 ## Project files
 
 The game uses Entity, Map, and Scene classes, a fixed time step, three types of moving AI, animation, a shader, music, and sound effects. The source code is in main.cpp and CS3113/. The shader files are in shaders/. Game art and audio are in assets/.
+
+[Jianghu: Immortal Peaks Lite](https://infreak.itch.io/jianghu-immortal-peaks-lite) artwork by InFreak (yusufkrtp).
