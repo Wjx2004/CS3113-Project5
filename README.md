@@ -53,5 +53,3 @@ The manuals and talisman are optional. The herbs, recipe, spirit core, and Merid
 ## Project files
 
 The game uses Entity, Map, and Scene classes, a fixed time step, three types of moving AI, animation, a shader, music, and sound effects. The source code is in main.cpp and CS3113/. The shader files are in shaders/. Game art and audio are in assets/.
-
-[Jianghu: Immortal Peaks Lite](https://infreak.itch.io/jianghu-immortal-peaks-lite) artwork by InFreak (yusufkrtp).
