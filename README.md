@@ -49,7 +49,3 @@ The manuals and talisman are optional. The herbs, recipe, spirit core, and Merid
 3. **Mist Bamboo Grove:** find two hidden herbs, the recipe, and optional manuals.
 4. **Ruined Mountain Shrine:** get the spirit core, brew the pill, and break the seal.
 5. **Moonlit Pass:** choose a route, avoid wolves and vines, and defeat the Wolf King.
-
-## Project files
-
-The game uses Entity, Map, and Scene classes, a fixed time step, three types of moving AI, animation, a shader, music, and sound effects. The source code is in main.cpp and CS3113/. The shader files are in shaders/. Game art and audio are in assets/.
